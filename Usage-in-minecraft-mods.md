@@ -1,6 +1,6 @@
 # Usage in minecraft mods
 ## Including
-To start using UniversalFriends in a utility mod, include `UniversalFriends-minecraft` instead of `UniversalFriends-core`:
+To start using UniversalFriends in a utility mod, include `UniversalFriends-minecraft` **and** `UniversalFriends-core`:
 
 With gradle:
 ```gradle
@@ -9,6 +9,7 @@ repositories {
 }
 
 dependencies {
+    implementation 'com.github.minecraft-initiative.UniversalFriends:UniversalFriends-core:-SNAPSHOT'
     implementation 'com.github.minecraft-initiative.UniversalFriends:UniversalFriends-minecraft:-SNAPSHOT'
 }
 ```
