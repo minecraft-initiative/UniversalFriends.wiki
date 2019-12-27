@@ -1,5 +1,7 @@
 # Configurations
 
+> If you haven't yet, you should read about what persons are [[here|Persons]]. 
+
 Configurations are the heart of your friend/enemy system. They hold information about the boundaries of [friendliness values](https://github.com/minecraft-initiative/UniversalFriends/blob/master/STANDARD.md#friendliness-values), and keep around a set of people you've saved.
 
 A configuration can be created like this:
